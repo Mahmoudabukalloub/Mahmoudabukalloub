@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Mahmoud Kamel Abu Kalloub 👋
+
+Medical Student at **Alexandria University, Faculty of Medicine** (Class of 2028), focusing on **General & Vascular Surgery**, **Medical Education**, and **Clinical Research**.
+
+- 🌐 **Official Portfolio:** [mabukalloub.com](https://mabukalloub.com)
+- 🔬 **ORCID:** [0009-0006-9956-3621](https://orcid.org)
+- 💼 **LinkedIn:** [Mahmoud Kamel Abu Kalloub](https://linkedin.com)
+- 📚 **ResearchGate:** [Mahmoud Abu-Kalloub](https://researchgate.net)
+- 📧 **Contact:** contact@mabukalloub.com
+
 
 <!--
 **Mahmoudabukalloub/Mahmoudabukalloub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
